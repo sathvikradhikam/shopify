@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+.vscode/
+/.idea/
+/.pytest_cache/
+node_modules/
+*.log
+/.pytest_cache/
+VScode/
+.venv
+python_ai/.venv/
+rails_api/vendor/
